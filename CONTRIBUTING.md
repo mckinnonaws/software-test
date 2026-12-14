@@ -22,6 +22,15 @@ DATABASE_URL=sqlite:///:memory: pytest -q
 
 Add or update tests in `tests/` for any behavior you change.
 
+## Code style
+
+No formatter or linter is configured yet, so follow the existing code:
+
+- Follow PEP 8 with 4-space indentation and a trailing comma in multi-line calls.
+- Group imports as standard library, third-party, then `app.*`, separated by blank lines.
+- Use absolute imports (`from app.core.config import settings`).
+- Keep endpoints in `app/api/v1/endpoints/` and business logic out of route handlers where practical.
+
 ## Database changes
 
 Include an Alembic migration (`alembic revision --autogenerate -m "message"`) with any model change, and review the generated file.
