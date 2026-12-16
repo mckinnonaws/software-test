@@ -17,6 +17,10 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000
 DATABASE_URL=sqlite:///:memory: pytest -q
 ```
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, test and PR guidelines.
+
 ## Endpoints
 
 - `/health`, `/ready`
